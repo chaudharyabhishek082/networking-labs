@@ -7,13 +7,13 @@ I am a BSc.CSIT student at Tribhuvan University, preparing for CCNA.
 ## Labs
 - 01 Switch and router interface configuration
   
-   #what I have practised here
--Set ip address of router.
--Set the speed and duplex mode of the router and switches.
--Shutdown the unused interfaces and add the description.
+   ##what I have practised here
+- Set ip address of router.
+- Set the speed and duplex mode of the router and switches.
+- Shutdown the unused interfaces and add the description.
   
-   #How I checked it
--Used 'show ip interfaces briefly' for router and 'show interfaces status' for switches.
+   ##How I checked it
+- Used 'show ip interfaces briefly' for router and 'show interfaces status' for switches.
 
    ## What I learned
 - Disabling unused switch interfaces helps prevent unauthorised devices from connecting.
