@@ -65,12 +65,13 @@ R2:
 
 ## What I learned
 - CIDR replaced the fixed classes (A, B, C) with flexible prefix lengths such as /24 or /27.
-- Subnetting splits a network into smaller ones. This reduces wasted addresses, shrinks broadcast domains and makes a network easier to organise.
-- Borrowing n bits from the host part gives 2^n subnets. With h host bits left, each subnet has 2^h - 2 usable hosts.
+- Subnetting splits a larger network into smaller ones. This reduces wasted addresses, makes broadcast domains smaller (which improves network performance), and makes the network easier to organise and secure.
+- Borrowing n bits from the host part gives 2^n subnets. With h host bits left, each subnet has 2^h addresses, of which 2^h - 2 are usable.
 - Network address: set all host bits to 0. Broadcast address: set all host bits to 1. The usable range is everything in between.
-- Cisco interfaces need the subnet mask in dotted decimal (for example 255.255.255.0), not the prefix length.
-- Point-to-point links between routers usually use /30.
+- Cisco interfaces need the subnet mask in dotted decimal, not the prefix length. For example, /24 = 255.255.255.0, /25 = 255.255.255.128, /26 = 255.255.255.192, /27 = 255.255.255.224.
+- Point-to-point links between routers usually use /30 (2 usable hosts). A /31 can also be used on some links.
 - VLSM allows different subnet sizes in one network. Assign the largest subnet first, then the next largest, to avoid overlap.
+- Block size method: block size = 2^(host bits in the octet where the prefix ends). The network address is the highest multiple of the block size not above the address, and the broadcast is network + block size - 1.
 
 ## Credit
 Lab based on Jeremy's IT Lab free CCNA course on YouTube.
