@@ -1,9 +1,9 @@
 # Lab 03: Subnetting and VLSM
 
 ## Topology
-![VLSM topology](vlsm-topology.png)
+![VLSM topology](VLSM.png)
 
-[Download the Packet Tracer file](Day%2015%20Lab%20-%20VLSM.pkt)
+[Download the Packet Tracer file](Lab%20-%20VLSM.pkt)
 
 ## What I practised
 - CIDR and prefix lengths
