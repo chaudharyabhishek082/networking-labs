@@ -1,9 +1,9 @@
 # Lab 02: Routing, Static Routes and Default Route
 
 ## Topology
-![Topology](topology.png)
+![Topology](configurestaticroute.png)
 
-[Download the Packet Tracer file](Configure%20static%20route.pkt)
+[Download the Packet Tracer file](Configuring%20static%20routes.pkt)
 
 ## What I practised in Routing
 - Reading the routing table with `show ip route`
