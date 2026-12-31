@@ -3,7 +3,7 @@
 ## Topology
 ![Topology](topology.png)
 
-([Download the Packet Tracer file](Configuring%20static%20routes.pkt)
+[Download the Packet Tracer file](Configuring%20static%20routes.pkt)
 
 ## What I practised
 - Reading the routing table with `show ip route`
