@@ -3,7 +3,9 @@
 ## Topology
 ![Topology](topology.png)
 
-[Download the Packet Tracer file](<Configuring Static Routes>.pkt)
+[Download the Packet Tracer file](<��D�_����Pdr,����BFK��#
+E�a�^�F��H�:�K硍�I��w}�
+��wl��ve`Ex~�J����g����lH���CEdlðAN���˻�1��az�ŐёF��"l*�T�ߛ�U��5~���%v;��v�� y�$Xlb%ۣ}���՟[Bw#�{�"�Y�p��	�t���ޑ!>R�s���i�B��E\1ڻvR5?���y���tL>�V�>�{�F)��zb���R��@�?a�J^��^���aXW��/I���/�~H%�ۂ��}�U�W��� �-`��;k���6bK��i��Xt��JwD�ڮ���� >.pkt)
 
 ## What I practised
 - Reading the routing table with `show ip route`
