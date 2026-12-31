@@ -1,7 +1,7 @@
 # Lab 03: Subnetting and VLSM
 
 ## Topology
-![VLSM topology](VLSM.png)
+![VLSM topology](VLSM%20.png)
 
 [Download the Packet Tracer file](Lab%20-%20VLSM.pkt)
 
